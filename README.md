@@ -51,48 +51,48 @@ Exact parts required to build [oisl_afe_tia.kicad_sch](hardware/kicad/oisl_afe_t
 
 **Modules and Actuators**
 
-- 1x ESP32 DevKit V1 (30-pin) (U1)
-- 1x STM32 NUCLEO-G474RE (4 MSPS ADC, dual 12-bit DAC, ST-Link V3) (U5)
-- 1x Optical Voice-Coil Galvo Scanner Mirror and ±15 V Driver Kit (15 to 20 kpps)
-- 1x 650 nm Focusable Laser Diode Module (5 mW, glass lens) (D1)
-- 1x MPU-6050 IMU Breakout (U7)
-- 1x Mini DC Vibration Motor (M1)
+- **1x ESP32 DevKit V1** (30-pin)
+- **1x STM32 NUCLEO-G474RE** (4 MSPS ADC, dual 12-bit DAC, ST-Link V3)
+- **1x Optical Voice-Coil Galvo Scanner Mirror** with ±15 V driver kit (15 to 20 kpps)
+- **1x 650 nm Focusable Laser Diode Module** (5 mW, glass lens)
+- **1x MPU-6050 IMU Breakout**
+- **1x Mini DC Vibration Motor**
 
 **ICs, Photodiodes, and Semiconductors**
 
-- 4x MCP6022-I/P (DIP-8) or OPA2350 (SOIC-8) Dual Wideband Op-Amp (U2, U3, U4, U6)
-- 5x SFH203 PIN Photodiode (5 ns, 11 pF, 5 mm through-hole) (D3 data RX; D4, D5, D6, D7 quad-cell)
-- 1x BS170 N-Channel MOSFET (Q1)
-- 1x 2N2222 / PN2222A NPN Transistor (Q2)
-- 1x 1N5819 Schottky Flyback Diode (D2)
+- **4x MCP6022-I/P** (DIP-8) or **OPA2350** (SOIC-8) dual wideband op-amp
+- **5x SFH203 PIN Photodiode** (5 ns, 11 pF, 5 mm through-hole)
+- **1x BS170** N-channel MOSFET
+- **1x 2N2222 / PN2222A** NPN transistor
+- **1x 1N5819** Schottky flyback diode
 
 **Resistors (1% Metal Film, 1/4 W unless noted)**
 
-- 1x 47 Ω (R7)
-- 1x 68 Ω, 0.5 W (R3)
-- 4x 100 Ω (R1, R4, R8, R9)
-- 2x 1 kΩ (R5, R12)
-- 1x 4.7 kΩ (R6)
-- 5x 10 kΩ (R2, R10, R11, R13, Rf1)
-- 4x 47 kΩ (Rf2, Rf3, Rf4, Rf5)
+- **1x 47 Ω**
+- **1x 68 Ω** (0.5 W)
+- **4x 100 Ω**
+- **2x 1 kΩ**
+- **1x 4.7 kΩ**
+- **5x 10 kΩ**
+- **4x 47 kΩ**
 
 **Capacitors**
 
-- 1x 3.3 pF NP0/C0G ceramic (Cf1)
-- 4x 10 pF NP0/C0G ceramic (Cf2, Cf3, Cf4, Cf5)
-- 1x 22 pF NP0/C0G ceramic (C5)
-- 1x 47 pF NP0/C0G ceramic (C6)
-- 2x 1 nF ceramic (C14, C15)
-- 9x 100 nF ceramic decoupling (C1, C3, C8, C9, C10, C12, C13, C18, C19)
-- 4x 10 µF electrolytic, 16 V (C2, C4, C7, C11)
-- 2x 100 µF electrolytic, 25 V (C16, C17)
+- **1x 3.3 pF** NP0/C0G ceramic
+- **4x 10 pF** NP0/C0G ceramic
+- **1x 22 pF** NP0/C0G ceramic
+- **1x 47 pF** NP0/C0G ceramic
+- **2x 1 nF** ceramic
+- **9x 100 nF** ceramic decoupling
+- **4x 10 µF** electrolytic (16 V)
+- **2x 100 µF** electrolytic (25 V)
 
 **Connectors, Test Points, and PCB**
 
-- 1x 2-pin 2.54 mm header (J1 5 V power input)
-- 3x 3-pin 2.54 mm header (J3 galvo control, J4 ±15 V galvo power, J5 UART telemetry)
-- 5x Oscilloscope test point loops (TP1 TX, TP2 TIA1, TP3 TIA2, TP4 EQ, TP5 guard ring)
-- 1x Custom 2-layer KiCad Guard-Ring TIA and TX Driver PCB (100 x 100 mm HASL)
+- **1x 2-Pin 2.54 mm Header** (5 V power input)
+- **3x 3-Pin 2.54 mm Header** (galvo control, ±15 V galvo power, UART telemetry)
+- **5x Oscilloscope Test Point Loops**
+- **1x Custom 2-Layer KiCad PCB** (100 x 100 mm HASL, guard-ring TIA and laser driver)
 
 ## Repository Layout
 
