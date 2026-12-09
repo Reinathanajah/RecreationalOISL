@@ -1,11 +1,11 @@
-phase,subsystem,part,package_or_variant,qty,est_idr,notes
-Phase 1,TX Modulator,ESP32 DevKit V1,Pre-soldered 30-pin devkit,1,0,Reuse existing board; RMT OOK/Manchester TX + CRC-16 framing
-Phase 1,650 nm Laser TX,650 nm Focusable Laser Diode Module (5 mW),Through-hole module + glass lens,1,35000,Single-wavelength 650 nm optical data link (no leaky mika WDM filters)
-Phase 1,Optical RX Photodiode,SFH203 PIN Photodiode,5 mm through-hole (5 ns / 11 pF),2,30000,1x active RX data channel + 1x spare
-Phase 1,Wideband TIA Op-Amp,MCP6022-I/P (breadboard) or OPA2350 (PCB),DIP-8 through-hole / SOIC-8,2,40000,Single-supply 3.3V-5V rail-to-rail wideband TIA front-end
-Phase 1,Fast TX Driver & Passives,BS170/2N2222 + 1% Metal Film R + NP0 C + Headers + Breadboard,Through-hole / 0805 PCB friendly,1,65000,Laser driver + Rf/Cf TIA compensation + oscilloscope test points
-Phase 1,Custom AFE PCB,2-Layer KiCad Guard-Ring TIA + TX Driver PCB (5 pcs),JLCPCB <= 100x100 mm HASL,1,160000,Beginner-solderable through-hole/0805 layout + analog guard ring
-Phase 2,RX DSP & Control,STM32 NUCLEO-G474RE,Pre-soldered Nucleo-64 (on-board ST-Link V3),1,330000,4 MSPS ADC + 12-bit DAC + FMAC/CORDIC DSP (real-time Eq & PD loop)
-Phase 2,FSM Actuator,Optical Galvo Scanner Mirror + Driver Kit,15-20 kpps plug-and-play voice-coil galvo,1,280000,Real 2nd-order current-driven fine-steering mirror actuator
-Phase 2,Quad-Cell Array,SFH203 PIN Photodiode (4-Quadrant Array),5 mm through-hole (5 ns / 11 pF),4,60000,4-quadrant beam position error sensor (dX, dY) for closed-loop pointing
-Phase 2,Disturbance Injector,MPU-6050 IMU + Mini DC Vibration Motor,Pre-soldered breakout + wired motor,1,45000,Physical baseplate disturbance d(t) coupling into optical bench
+subsystem,part,package_or_variant,qty,est_idr,notes
+TX Modulator,ESP32 DevKit V1,Pre-soldered 30-pin devkit,1,0,RMT OOK/Manchester TX + CRC-16 framing
+650 nm Laser TX,650 nm Focusable Laser Diode Module (5 mW),Through-hole module + glass lens,1,35000,Single-wavelength 650 nm optical data link
+Optical RX Photodiode,SFH203 PIN Photodiode,5 mm through-hole (5 ns / 11 pF),2,30000,1x active RX data channel + 1x spare
+Wideband TIA Op-Amp,MCP6022-I/P (breadboard) or OPA2350 (PCB),DIP-8 through-hole / SOIC-8,2,40000,Single-supply 3.3V-5V rail-to-rail wideband TIA front-end
+Fast TX Driver & Passives,BS170 + 1% Metal Film R + NP0 C + Headers + Breadboard,Through-hole / 0805 PCB friendly,1,65000,Laser driver + Rf/Cf TIA compensation + oscilloscope test points
+Custom AFE PCB,2-Layer KiCad Guard-Ring TIA + TX Driver PCB (5 pcs),JLCPCB <= 100x100 mm HASL,1,160000,Beginner-solderable through-hole/0805 layout + analog guard ring
+RX DSP & Control,STM32 NUCLEO-G474RE,Pre-soldered Nucleo-64 (on-board ST-Link V3),1,330000,4 MSPS ADC + dual 12-bit DAC + FMAC/CORDIC DSP
+FSM Actuator,Optical Galvo Scanner Mirror + Driver Kit,15-20 kpps voice-coil galvo + +/-15V driver,1,280000,2nd-order current-driven fine-steering mirror actuator
+Quad-Cell Array,SFH203 PIN Photodiode (4-Quadrant Array),5 mm through-hole (5 ns / 11 pF),4,60000,4-quadrant beam position error sensor (dX, dY) for closed-loop pointing
+Disturbance Injector,MPU-6050 IMU + Mini DC Vibration Motor,Pre-soldered breakout + wired motor + 2N2222/1N5819,1,45000,Physical baseplate disturbance d(t) coupling into optical bench
