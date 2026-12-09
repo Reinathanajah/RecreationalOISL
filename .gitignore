@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# PlatformIO / Firmware builds
+firmware/**/.pio/
+firmware/**/.vscode/
+
+# KiCad temporary & backup files
+hardware/kicad/*-backups/
+hardware/kicad/*.lck
+hardware/kicad/fp-info-cache
+
+# Local capture dumps
+captures/*.wav
+captures/*.bin
+.env

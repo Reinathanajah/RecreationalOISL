@@ -1,0 +1,31 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1
+      }
+    }
+  },
+  "meta": {
+    "filename": "oisl_afe_tia.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default"
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "page_layout_descr_file": "${KIPRJMOD}/blank.kicad_wks"
+  },
+  "sheets": [
+    [
+      "d6b11532-f2c0-4efb-a8e0-726e4d1b6d69",
+      "RecreationalOISL"
+    ]
+  ]
+}
