@@ -47,24 +47,57 @@ Source KiCad 10 schematic: [oisl_afe_tia.kicad_sch](hardware/kicad/oisl_afe_tia.
 
 ### Bill of Materials
 
-Full itemized pricing is maintained in [bom_benchtop.csv](hardware/bom/bom_benchtop.csv).
+Exact parts required to build [oisl_afe_tia.kicad_sch](hardware/kicad/oisl_afe_tia.kicad_sch):
 
-- ESP32 DevKit V1 (30-pin) x1
-- 650 nm Focusable Laser Diode Module (5 mW, glass lens) x1
-- SFH203 PIN Photodiode (5 ns, 11 pF, 5 mm through-hole, data RX and spare) x2
-- MCP6022-I/P (DIP-8) or OPA2350 (SOIC-8) Wideband Op-Amp x2
-- BS170 N-Channel MOSFET laser driver stage
-- 1% metal film resistors, NP0 compensation capacitors, decoupling capacitors, pin headers, and oscilloscope test points
-- Custom 2-layer KiCad Guard-Ring TIA and TX Driver PCB (100 x 100 mm HASL)
-- STM32 NUCLEO-G474RE (4 MSPS ADC, dual 12-bit DAC, FMAC/CORDIC, ST-Link V3) x1
-- Optical Voice-Coil Galvo Scanner Mirror and ±15 V Driver Kit (15 to 20 kpps) x1
-- SFH203 PIN Photodiode (4-Quadrant Quad-Cell Array) x4
-- MPU-6050 IMU Breakout and Mini DC Vibration Motor with 2N2222 / 1N5819 driver x1
+**Modules and Actuators**
+
+- 1x ESP32 DevKit V1 (30-pin) (U1)
+- 1x STM32 NUCLEO-G474RE (4 MSPS ADC, dual 12-bit DAC, ST-Link V3) (U5)
+- 1x Optical Voice-Coil Galvo Scanner Mirror and ±15 V Driver Kit (15 to 20 kpps)
+- 1x 650 nm Focusable Laser Diode Module (5 mW, glass lens) (D1)
+- 1x MPU-6050 IMU Breakout (U7)
+- 1x Mini DC Vibration Motor (M1)
+
+**ICs, Photodiodes, and Semiconductors**
+
+- 4x MCP6022-I/P (DIP-8) or OPA2350 (SOIC-8) Dual Wideband Op-Amp (U2, U3, U4, U6)
+- 5x SFH203 PIN Photodiode (5 ns, 11 pF, 5 mm through-hole) (D3 data RX; D4, D5, D6, D7 quad-cell)
+- 1x BS170 N-Channel MOSFET (Q1)
+- 1x 2N2222 / PN2222A NPN Transistor (Q2)
+- 1x 1N5819 Schottky Flyback Diode (D2)
+
+**Resistors (1% Metal Film, 1/4 W unless noted)**
+
+- 1x 47 Ω (R7)
+- 1x 68 Ω, 0.5 W (R3)
+- 4x 100 Ω (R1, R4, R8, R9)
+- 2x 1 kΩ (R5, R12)
+- 1x 4.7 kΩ (R6)
+- 5x 10 kΩ (R2, R10, R11, R13, Rf1)
+- 4x 47 kΩ (Rf2, Rf3, Rf4, Rf5)
+
+**Capacitors**
+
+- 1x 3.3 pF NP0/C0G ceramic (Cf1)
+- 4x 10 pF NP0/C0G ceramic (Cf2, Cf3, Cf4, Cf5)
+- 1x 22 pF NP0/C0G ceramic (C5)
+- 1x 47 pF NP0/C0G ceramic (C6)
+- 2x 1 nF ceramic (C14, C15)
+- 9x 100 nF ceramic decoupling (C1, C3, C8, C9, C10, C12, C13, C18, C19)
+- 4x 10 µF electrolytic, 16 V (C2, C4, C7, C11)
+- 2x 100 µF electrolytic, 25 V (C16, C17)
+
+**Connectors, Test Points, and PCB**
+
+- 1x 2-pin 2.54 mm header (J1 5 V power input)
+- 3x 3-pin 2.54 mm header (J3 galvo control, J4 ±15 V galvo power, J5 UART telemetry)
+- 5x Oscilloscope test point loops (TP1 TX, TP2 TIA1, TP3 TIA2, TP4 EQ, TP5 guard ring)
+- 1x Custom 2-layer KiCad Guard-Ring TIA and TX Driver PCB (100 x 100 mm HASL)
 
 ## Repository Layout
 
 - [assets/](assets/) holds the terminal emblem, stack badges, architecture diagrams, and exported SCD renders.
 - [sim/](sim/) contains the Python digital twin modules for attitude control, FSM servo, 650 nm FSO channel, baseband PHY, TIA equalizer, and plotting.
-- [hardware/](hardware/) contains the hardware BOM ([bom_benchtop.csv](hardware/bom/bom_benchtop.csv)) and KiCad 10 schematic project ([hardware/kicad/](hardware/kicad/)).
+- [hardware/kicad/](hardware/kicad/) contains the KiCad 10 schematic project, custom symbol library, and borderless SCD exports.
 - [firmware/](firmware/) contains PlatformIO C++20 firmware workspaces for the ESP32 transmitter and STM32G474 receiver.
 - [tests/](tests/), [results/](results/), and [captures/](captures/) store analytical checkpoint suites, generated plots, and oscilloscope/UART traces.
