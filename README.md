@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo_oisl.png" width="240" alt="RecreationalOISL 3D Optical Terminal Emblem" />
+  <img src="assets/logo_oisl.png" width="200" alt="RecreationalOISL Optical Inter-Satellite Link Terminal" />
 
   # RecreationalOISL
 
